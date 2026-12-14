@@ -1,0 +1,5 @@
+data = "NETG India"
+print(data)
+dir(str)
+data[4]
+data[0:3]
