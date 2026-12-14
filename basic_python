@@ -1,0 +1,7 @@
+
+data = "India"
+print(data)
+type(data)
+id(data)
+for item in data:
+print(item)
